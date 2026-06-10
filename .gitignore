@@ -1,0 +1,23 @@
+# Build folders
+x64/
+Debug/
+Release/
+.vs/
+
+# Visual Studio user files
+*.vcxproj.user
+*.suo
+*.user
+*.sdf
+*.opensdf
+
+# Compiled files
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+
+# Data files
+#library_data.csv
+#library_report.txt
